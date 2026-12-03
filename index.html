@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff2f3">
+<meta name="description" content="A tiny love question for Anshika.">
+<title>A Little Question for Anshika 🧸</title>
+<style>
+:root{color-scheme:light;--berry:#9b405d;--rose:#d9587b;--ink:#543c43;--cream:#fffaf4}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100svh;overflow-x:hidden;overflow-y:auto;display:grid;place-items:center;padding:22px 16px;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 12% 18%,#ffdae5 0,transparent 34%),radial-gradient(ellipse at 90% 86%,#f8dfcb 0,transparent 35%),linear-gradient(140deg,#fff8f0,#ffedf1 55%,#fff5e9)}
+.hearts{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.heart{position:absolute;bottom:-50px;color:#dc7892;opacity:0;animation:float-up linear infinite;filter:drop-shadow(0 5px 8px #d76c8622)}
+@keyframes float-up{0%{transform:translateY(0) rotate(-12deg) scale(.7);opacity:0}12%{opacity:.48}85%{opacity:.3}100%{transform:translateY(-115vh) rotate(22deg) scale(1.15);opacity:0}}
+.card{position:relative;z-index:1;width:min(100%,520px);padding:30px 28px 24px;text-align:center;background:#fffdf8e8;border:1px solid #fff;border-radius:32px;box-shadow:0 25px 78px #a94c5c20,inset 0 1px 0 white;backdrop-filter:blur(14px)}
+.eyebrow{margin:0 0 5px;color:#ad6878;font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+h1{margin:0;color:var(--berry);font:700 clamp(2.15rem,8vw,3.1rem) Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+.subtitle{margin:9px 0 0;color:#765d61;font-size:clamp(.94rem,3.7vw,1.05rem);line-height:1.5}
+.bear-wrap{position:relative;width:194px;height:169px;margin:10px auto 0;display:grid;place-items:center}.bear-wrap:before{content:"";position:absolute;width:143px;height:119px;bottom:0;background:#ffe9df;border-radius:50%}.bear{position:relative;width:158px;height:158px;filter:drop-shadow(0 8px 3px #82533314);animation:bob 3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(2px) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+.question{margin:3px 0 0;color:#693d4b;font:700 clamp(1.45rem,5vw,1.8rem) Georgia,"Times New Roman",serif}
+.hint{min-height:1.5em;margin:9px 0 0;color:#87505f;font-size:.92rem;font-weight:650;line-height:1.45}
+.button-stage{position:relative;width:min(100%,370px);height:184px;margin:5px auto 0}
+button{border:0;border-radius:999px;padding:13px 22px;font-family:inherit;font-size:1rem;font-weight:750;white-space:nowrap;cursor:pointer;touch-action:manipulation;box-shadow:0 8px 18px #a94c5c20;transition:transform .18s,box-shadow .18s}
+button:hover{transform:translateY(-2px);box-shadow:0 11px 22px #a94c5c30}button:focus-visible{outline:3px solid #784359;outline-offset:4px}
+#yes{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);background:linear-gradient(135deg,#e87691,#cf5275);color:white}
+#yes:hover{transform:translate(-50%,-53%)}
+#no{position:absolute;left:6px;top:6px;z-index:3;background:#fff;color:#763c50;border:2px solid #e4a0b0;box-shadow:0 5px 13px #a94c5c22}
+#reaction{min-height:3.1em;margin:0 auto;color:#a0526b;font:italic 600 clamp(.94rem,3.7vw,1.06rem) Georgia,serif;line-height:1.5;transition:opacity .18s}
+.footer{margin:10px 0 0;color:#a17e7e;font-size:.76rem;letter-spacing:.04em}
+.success{display:none;position:absolute;inset:0;z-index:5;border-radius:32px;background:linear-gradient(145deg,#fff9f4fa,#ffedf2fa);place-items:center;padding:26px}.success.show{display:grid;animation:appear .45s ease both}.success-inner{position:relative;z-index:2}.success .big-heart{font-size:4.8rem;line-height:1;animation:pulse .75s ease-in-out infinite alternate;filter:drop-shadow(0 9px 12px #e4748b55)}
+@keyframes pulse{to{transform:scale(1.16)}}@keyframes appear{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+.confetti{position:fixed;z-index:8;top:-30px;pointer-events:none;animation:fall 2.6s ease-in forwards}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(620deg);opacity:0}}
+@media(max-width:420px){body{padding:14px 12px}.card{padding:24px 18px 20px;border-radius:27px}.bear-wrap{height:153px}.bear{width:146px;height:146px}.button-stage{height:176px}button{padding:12px 19px}.success{border-radius:27px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+<main class="card">
+<p class="eyebrow">A tiny question, just for you</p>
+<h1>Hey Anshika! <span aria-hidden="true">❤️</span></h1>
+<p class="subtitle">Someone has a very important question for you...</p>
+<div class="bear-wrap">
+<svg class="bear" viewBox="0 0 200 200" role="img" aria-label="A cute teddy bear holding a little heart">
+<ellipse cx="100" cy="177" rx="57" ry="13" fill="#d8ae95" opacity=".24"/>
+<circle cx="48" cy="48" r="24" fill="#a96e4c"/><circle cx="48" cy="48" r="13" fill="#e8bba0"/><circle cx="152" cy="48" r="24" fill="#a96e4c"/><circle cx="152" cy="48" r="13" fill="#e8bba0"/>
+<ellipse cx="100" cy="142" rx="54" ry="49" fill="#b77b55"/><ellipse cx="100" cy="148" rx="30" ry="27" fill="#f2d6bc"/>
+<ellipse cx="62" cy="121" rx="19" ry="29" transform="rotate(30 62 121)" fill="#a96e4c"/><ellipse cx="138" cy="121" rx="19" ry="29" transform="rotate(-30 138 121)" fill="#a96e4c"/>
+<ellipse cx="72" cy="177" rx="25" ry="16" fill="#a96e4c"/><ellipse cx="128" cy="177" rx="25" ry="16" fill="#a96e4c"/><circle cx="100" cy="79" r="53" fill="#b77b55"/>
+<ellipse cx="100" cy="99" rx="29" ry="22" fill="#f2d6bc"/><ellipse cx="82" cy="78" rx="5" ry="7" fill="#4d3432"/><ellipse cx="118" cy="78" rx="5" ry="7" fill="#4d3432"/>
+<circle cx="80" cy="75" r="1.6" fill="white"/><circle cx="116" cy="75" r="1.6" fill="white"/><ellipse cx="100" cy="92" rx="7" ry="5" fill="#563b37"/>
+<path d="M100 97q-6 9-13 2M100 97q6 9 13 2" fill="none" stroke="#765047" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="70" cy="96" rx="8" ry="4" fill="#e99491" opacity=".58"/><ellipse cx="130" cy="96" rx="8" ry="4" fill="#e99491" opacity=".58"/><path d="M100 111c-7-9-21 1 0 17 21-16 7-26 0-17z" fill="#e76582"/>
+</svg></div>
+<p class="question">Do you love me?</p>
+<p class="hint" id="hint" aria-live="polite">Choose wisely… the teddy is watching 🧸</p>
+<div class="button-stage" id="stage"><button id="yes" type="button">Yes, I do! ❤️</button><button id="no" type="button">No 🙈</button></div>
+<p id="reaction" aria-live="polite">Go on, try the other one… if you can 😋</p>
+<p class="footer">made with a little extra love ✨</p>
+<section class="success" id="success" aria-live="polite" aria-hidden="true"><div class="success-inner"><div class="big-heart" aria-hidden="true">❤️</div><h2 style="margin:16px 0 8px;color:var(--berry);font:700 clamp(1.8rem,7vw,2.5rem) Georgia,serif">I knew it!</h2><p style="margin:0;color:#765d61;font-size:1rem;line-height:1.6">I love you too, Anshika! ❤️</p><p style="margin:12px 0 0;color:#765d61">You just made my whole day. 🧸</p></div></section>
+</main>
+<script>
+(()=>{
+  const hearts=document.querySelector('#hearts');
+  for(let i=0;i<18;i++){
+    const heart=document.createElement('span');heart.className='heart';heart.textContent=['♡','♥','❤'][i%3];
+    heart.style.left=(Math.random()*100)+'%';heart.style.fontSize=(14+Math.random()*21)+'px';heart.style.animationDuration=(11+Math.random()*13)+'s';heart.style.animationDelay=(-Math.random()*22)+'s';hearts.append(heart);
+  }
+  const stage=document.querySelector('#stage'),yes=document.querySelector('#yes'),no=document.querySelector('#no');
+  const reaction=document.querySelector('#reaction'),hint=document.querySelector('#hint');
+  const messages=[
+    'Nice try! The teddy says… not so fast 🧸',
+    'Nope, I’m off on another little adventure 💨',
+    'Catch me if you can, Anshika! 🙈',
+    'That button has places to be 💕',
+    'The teddy is giggling… try again! 🧸',
+    'Still here? My answer is still YES ❤️',
+    'One more hop! You almost caught me ✨',
+    'Aww, you’re persistent! The teddy approves 💗'
+  ];
+  let lastSpot=null,messageIndex=0;
+  function moveNo(){
+    const box=stage.getBoundingClientRect(),yesBox=yes.getBoundingClientRect();
+    const w=no.offsetWidth,h=no.offsetHeight,pad=6;
+    const maxX=Math.max(pad,box.width-w-pad),maxY=Math.max(pad,box.height-h-pad);
+    const xs=[pad,maxX*.25,(pad+maxX)/2,maxX*.75,maxX].map(x=>Math.round(x));
+    const ys=[pad,Math.round(maxY)];
+    const spots=[];
+    for(const y of ys)for(const x of xs){
+      const spot={x,y};if(spots.some(p=>p.x===x&&p.y===y))continue;
+      const r={left:box.left+x,right:box.left+x+w,top:box.top+y,bottom:box.top+y+h};
+      const overlaps=!(r.right<=yesBox.left-8||r.left>=yesBox.right+8||r.bottom<=yesBox.top-8||r.top>=yesBox.bottom+8);
+      if(!overlaps)spots.push(spot);
+    }
+    const different=spots.filter(p=>!lastSpot||Math.hypot(p.x-lastSpot.x,p.y-lastSpot.y)>35);
+    const choices=different.length?different:spots.filter(p=>!lastSpot||p.x!==lastSpot.x||p.y!==lastSpot.y);
+    if(!choices.length)return;
+    const next=choices[Math.floor(Math.random()*choices.length)];
+    no.style.left=next.x+'px';no.style.top=next.y+'px';lastSpot=next;
+    reaction.style.opacity='0';
+    requestAnimationFrame(()=>{reaction.textContent=messages[messageIndex%messages.length];messageIndex++;reaction.style.opacity='1';});
+    hint.textContent='The “No” button has made another escape!';
+  }
+  moveNo();
+  no.addEventListener('click',moveNo);
+  window.addEventListener('resize',moveNo);
+  yes.addEventListener('click',()=>{
+    const success=document.querySelector('#success');success.classList.add('show');success.setAttribute('aria-hidden','false');yes.disabled=true;no.disabled=true;
+    const symbols=['❤️','💕','💗','💖','✨','💝'];
+    for(let i=0;i<36;i++){const p=document.createElement('span');p.className='confetti';p.textContent=symbols[Math.floor(Math.random()*symbols.length)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(16+Math.random()*24)+'px';p.style.setProperty('--drift',(Math.random()*220-110)+'px');p.style.animationDelay=Math.random()*.8+'s';document.body.append(p);setTimeout(()=>p.remove(),3600);}
+  });
+})();
+</script>
+</body>
+</html>
